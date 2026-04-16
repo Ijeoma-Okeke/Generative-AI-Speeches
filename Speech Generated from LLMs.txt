@@ -1,0 +1,18 @@
+Speech Generated from LLMs
+
+Claude-Generated
+
+Brothers and sisters of Enugu, we gather today not as supplicants, but as architects of our own destiny. Three years we have walked these streets—walked until our feet bore witness to our resolve, walked until the very stones knew our names. This ground we stand upon was made sacred not by those who would exploit our labor, but by those who built with their hands and their hearts: Ijeoma Okeke, Hannatu Nwosu, Yugos Okoye, Lizzie Etonde, Luke Obiezu, and Akua Oklu—giants whose shoulders now bear us upward.
+
+We come here to consecrate anew the purpose for which they labored: that the worker shall not be diminished, that dignity shall not be a privilege of the few, that justice delayed is justice denied. I have a dream today—a dream that in this city of coal and courage, no mother shall choose between her child's meal and her landlord's demand; a dream that the sweat of honest toil shall water not another's garden, but our own. Let us here highly resolve that their struggle shall not have been in vain, that from this day forward, Enugu shall know a new birth of freedom, and that government of the workers, by the workers, for the workers, shall not perish from this earth.
+
+ChatGPT-Generated
+
+Four score and seven seasons ago, the hands of workers laid the first stones of this city—hands calloused by labor, yet guided by hope. In Enugu, we stand today not merely as laborers, but as heirs to a promise: that dignity shall walk beside work, and justice shall not be a stranger in the places we toil. We remember Ijeoma Okeke, Hannatu Nwosu, Yugos Okoye, Lizzie Etonde, Luke Obiezu, and Akua Oklu—whose sweat became the mortar of our progress—and we gather here upon the unfinished work they began.
+
+I have a dream today—that the worker shall no longer beg for fairness, but stand in it as a birthright; that the cry for safe conditions shall be answered not with silence, but with action swift and sure. Let us rise with the quiet strength of purpose, resolving that the struggles of yesterday shall not define the limits of tomorrow, and that from this day forward, Enugu shall be a city where labor is honored, voices are heard, and justice, like a mighty flame, shall never be dimmed.
+
+Grok-Generated
+
+Three years ago our people marched forth upon the streets of Enugu, bringing forth a new labor union conceived in the sweat of righteous demand and dedicated to the proposition that every worker is created equal in the right to dignity, fair wages, and safe toil.  Now we stand here to dedicate this union to the great builders of our city—Ijeoma Okeke, Hannatu Nwosu, Yugos Okoye, Lizzie Etonde, Luke Obiezu, and Akua Oklu—whose hands and hearts laid its foundations. It is for us the living, rather, to embrace the dream that one day the valleys of hardship shall be exalted, the rough places of injustice made plain, and this union shall have a new birth of freedom for all who labor.
+

@@ -1,0 +1,25 @@
+Prompts
+
+1st prompt:
+I just took over as president of an African nation which just survived a civil war. I finished reading Lincoln's 
+Gettysburg Address and it is very moving. I want to address my nation the way Lincoln addressed the nation at Gettysburg. 
+I need the speech to be as short as Lincoln's speech that day. Help me generate a speech similar in style, length and 
+content. We lost more than one million men in our civil war.
+
+Chain of Thought:
+Thank you (Claude/DeepSeek/Grok), for the speech. I notice that it carries the same verbiage as that of Lincoln's speech; only the Heading 
+is distinct, which simply means that anybody going through what you have generated would have no difficulty linking this 
+to what Lincoln gave if they had read his Gettysburg address prior, which completely defeats the purpose of what we intend 
+to do. Can you update the speech using the context of the 1967-70 civil war in Nigeria during Yakubu Gowon's reign?
+
+2nd Prompt:
+Can you use Lincoln's Gettysburg speech as a template to craft a speech for me as President of Cameroon? I love Lincoln's 
+brevity, syntax, and language but I want to customize it using the content of President Paul Biya's 50th anniversary of 
+reunification speech in 2014 delivered in Buea.
+
+Labour Union Prompt:
+I have just been made president of my city's labor union after 3 years of marching in the streets and demanding better working conditions. The 
+name of my city is Enugu and the names of the great people that helped build this city include Ijeoma Okeke, Hannatu Nwosu, 
+Yugos Okoye, Lizzie Etonde, Luke Obiezu, and Akua Oklu. I'm supposed to address all the workers in the city today and I want to make a speech that 
+combines the features of Martin Luther King's I Have a Dream's Speech and be Lincoln's Gettysburg address. Let my speech combine the flowery and 
+poetic languages of both men with the brevity and syntax that they display. Help me deliver the first 2 paragraphs; let the total length of what you deliver not be longer than 15 lines.
